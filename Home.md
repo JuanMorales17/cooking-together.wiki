@@ -1,0 +1,1 @@
+![diagrama espina de pescado](https://i.postimg.cc/0yVwy48w/Gr-fico-Diagrama-de-Ishikawa-Espina-de-Pescado-Factores-Proyecto-Minimalista-y-Elegante-Negro-Blanc.jpg)
